@@ -1,6 +1,8 @@
 # Inner Product Is Outside the Communication Polynomial Hierarchy
 
-Lean 4 formalization of results from the paper by Scott Duke Kominers and Justin Thaler.
+[Read the paper (PDF)](inner-product.pdf) by Scott Duke Kominers and Justin Thaler.
+
+This repository contains the Lean 4 formalization of the results listed below.
 
 The main lower bound is `InnerProduct.ip_not_in_PHcc` in [Main.lean](InnerProduct/Main.lean). It states that inner product modulo two lies outside the communication polynomial hierarchy. [Defs.lean](InnerProduct/Defs.lean) defines the function, rectangle formulas, and the complexity class.
 

@@ -1,0 +1,4 @@
+/build/
+/openai-math/
+/.lake/
+.DS_Store
